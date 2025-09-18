@@ -1,0 +1,312 @@
+/* Color palette */
+:root {
+    --dark-blue: #0b3d91;
+    --teal: #008080;
+    --brown: #8b5e3c;
+    --white: #ffffff;
+    --light-bg: #f5f7fa;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--light-bg);
+    color: var(--dark-blue);
+    line-height: 1.6;
+}
+
+header {
+    background-color: var(--dark-blue);
+    color: var(--white);
+    padding: 2rem 1rem;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.5rem;
+    letter-spacing: 2px;
+}
+
+header p {
+    font-size: 1.2rem;
+    margin-top: 0.5rem;
+    color: var(--teal);
+}
+
+main {
+    max-width: 1100px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+}
+
+section {
+    margin-bottom: 3rem;
+}
+
+h2 {
+    border-bottom: 3px solid var(--brown);
+    padding-bottom: 0.3rem;
+    color: var(--brown);
+    margin-bottom: 1rem;
+    font-weight: 700;
+}
+
+.facts {
+    background-color: var(--white);
+    padding: 1.5rem 2rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    font-size: 1.1rem;
+}
+
+.facts ul, .studies ul {
+    padding-left: 1.5rem;
+}
+
+.facts li, .studies li {
+    margin-bottom: 0.8rem;
+}
+
+.studies {
+    background-color: var(--teal);
+    color: var(--white);
+    padding: 1.5rem 2rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    font-size: 1.1rem;
+}
+
+.jobs-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.8rem;
+}
+
+.job-card {
+    background-color: var(--white);
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: default;
+}
+
+.job-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.job-image {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-bottom: 4px solid var(--brown);
+}
+
+.job-content {
+    padding: 1rem 1.2rem 1.5rem;
+}
+
+.job-title {
+    color: var(--dark-blue);
+    font-size: 1.3rem;
+    margin: 0 0 0.5rem;
+    font-weight: 700;
+}
+
+.job-desc {
+    color: #444;
+    font-size: 1rem;
+    line-height: 1.5;
+}
+
+footer {
+    background-color: var(--dark-blue);
+    color: var(--white);
+    text-align: center;
+    padding: 1rem;
+    font-size: 0.9rem;
+    letter-spacing: 1px;
+}
+.careers-info {
+    background-color: var(--white);
+    padding: 2rem 2.5rem;
+    border-radius: 12px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    margin-bottom: 3rem;
+}
+
+.careers-info h2 {
+    color: var(--brown);
+    font-size: 1.8rem;
+    margin-bottom: 1.5rem;
+    text-align: center;
+    border-bottom: 3px solid var(--brown);
+    display: inline-block;
+    padding-bottom: 0.5rem;
+}
+
+.career-stats, .career-paths, .skills-section {
+    margin-top: 2rem;
+}
+
+.career-stats {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    justify-content: space-between;
+}
+
+.stat-card {
+    flex: 1 1 30%;
+    background-color: #fdfdfd;
+    border-radius: 8px;
+    padding: 1rem;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.05);
+    text-align: center;
+}
+
+.stat-number {
+    font-size: 1.6rem;
+    font-weight: bold;
+    color: var(--dark-blue);
+    margin-bottom: 0.3rem;
+}
+
+.path-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 1.2rem;
+}
+
+.path-card {
+    background-color: #fdfdfd;
+    padding: 1rem 1.2rem;
+    border-radius: 8px;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.05);
+}
+
+.skills-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+    margin-top: 1.5rem;
+}
+
+.skill-category {
+    flex: 1 1 45%;
+}
+
+.skill-category ul {
+    padding-left: 1.2rem;
+    margin-top: 0.5rem;
+}
+
+.skill-category li {
+    margin-bottom: 0.5rem;
+}
+
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 2rem;
+    }
+    
+    .jobs-grid {
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 1.5rem;
+    }
+}
+
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 1.8rem;
+    }
+    
+    header p {
+        font-size: 1rem;
+    }
+    
+    .job-image {
+        height: 160px;
+    }
+    
+    .facts, .studies {
+        padding: 1.2rem 1.5rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .jobs-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .job-image {
+        height: 140px;
+    }
+    
+    main {
+        margin: 1.5rem auto;
+    }
+    
+    section {
+        margin-bottom: 2rem;
+    }
+}
+.jobs-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+  padding: 1rem 0;
+}
+
+.job-card {
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+  transition: transform 0.2s;
+}
+
+.job-card:hover {
+  transform: translateY(-5px);
+}
+
+.job-card img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+}
+
+.job-card h4 {
+  margin: 0.5rem 1rem 0 1rem;
+  font-size: 1.1rem;
+}
+
+.job-card p {
+  margin: 0.5rem 1rem 1rem 1rem;
+  font-size: 0.95rem;
+  color: #333;
+}
+.filter-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+  align-items: center;
+}
+
+.filter-controls input,
+.filter-controls select {
+  padding: 0.5rem;
+  font-size: 1rem;
+}
